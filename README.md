@@ -3,7 +3,7 @@
 ## 🌐 Connect with me
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://facebook.com/@aldrie.bqrn)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aldriebaquiran51@gmail.com)
-[![Inertia Digital Solutions](https://img.shields.io/badge/Agency-Inertia_Digital_Solutions-%23000000.svg?style=for-the-badge)](#) <!-- Add your agency link if you have one -->
+[![Inertia Digital Solutions](https://img.shields.io/badge/Agency-Inertia_Digital_Solutions-%23000000.svg?style=for-the-badge)](#)
 
 <br />
 
@@ -35,30 +35,18 @@
 
 ## 📊 GitHub Analytics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aldrieBQRN&theme=dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img src="https://nirzak-streak-stats.vercel.app/?user=aldrieBQRN&theme=dark&hide_border=true" alt="GitHub Streak" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aldrieBQRN&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact&hide=html,jupyter%20notebook" alt="Top Languages" />
-</p>
+![](https://github-readme-stats.vercel.app/api?username=aldrieBQRN&theme=dark&hide_border=true&include_all_commits=true&count_private=true)
+
+![](https://github-readme-streak-stats.herokuapp.com/?user=aldrieBQRN&theme=dark&hide_border=true)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=aldrieBQRN&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact&hide=html,jupyter%20notebook)
 
 ## 🏆 GitHub Trophies
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=aldrieBQRN&theme=dark&no-frame=true&no-bg=true&margin-w=4" alt="Trophies" />
-</p>
 
-### 🔝 Top Contributed Repos
-<p align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=aldrieBQRN&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Top Contributed Repos" />
-</p>
+![](https://github-profile-trophy-unserori.vercel.app/?username=aldrieBQRN&theme=dark&no-frame=true&no-bg=true&margin-w=4)
 
 ---
 
-<p align="center">
-  <a href="https://visitcount.itsvg.in">
-    <img src="https://visitcount.itsvg.in/api?id=aldrieBQRN&icon=0&color=0" alt="Visit Count" />
-  </a>
-</p>
+[![](https://visitcount.itsvg.in/api?id=aldrieBQRN&icon=0&color=0)](https://visitcount.itsvg.in)
 
 </div>
